@@ -1,0 +1,24 @@
+name: flutter_html_to_pdf_downloader
+description: "A Flutter package to convert HTML content to PDF and save/share it, with built-in permission handling and snackbar notifications."
+version: 0.1.0
+homepage: https://github.com/jatinkalwar/flutter_html_to_pdf_downloader
+repository: https://github.com/jatinkalwar/flutter_html_to_pdf_downloader
+issue_tracker: https://github.com/jatinkalwar/flutter_html_to_pdf_downloader/issues
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^12.0.1
+  path_provider: ^2.1.5
+  share_plus: ^13.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
